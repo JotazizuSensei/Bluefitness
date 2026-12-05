@@ -63,56 +63,56 @@
       "desc": "O que recebemos, o que escolhemos transmitir e a beleza de permanecer na vida dos outros."
     },
     {
-      "title": "O que fazemos com a inveja",
+      "title": "A alegria de ver alguém conseguir",
       "stages": [
         {
           "start": 0,
           "end": 60,
-          "title": "Uma emoção difícil de admitir",
-          "text": "Sintam a respiração, o apoio das mãos, dos pés e da zona lombar.\n\nHá emoções que mostramos facilmente e outras que preferimos esconder. A inveja costuma pertencer ao segundo grupo. Pode surgir quando alguém recebe uma oportunidade que desejávamos, ou quando vemos uma vida que imaginávamos para nós.\n\nRecordem, se quiserem, uma situação ligeira em que reconheceram essa emoção.",
-          "pause": 15
+          "title": "Uma notícia boa",
+          "text": "Sintam a respiração. As mãos, os pés e a zona lombar em contacto com o chão.\n\nImaginem que alguém de quem gostam vos telefona. Há qualquer coisa diferente na voz. Antes de contar o que aconteceu, já se percebe que traz uma notícia boa. Talvez tenha conseguido um emprego, aprendido algo que julgava impossível ou acabado uma tarefa que durante meses lhe pareceu maior do que as suas forças. O que sentem ao ouvir aquela voz? Deixem que a resposta apareça, sem a procurar.",
+          "pause": 11
         },
         {
           "start": 60,
           "end": 120,
-          "title": "O que realmente desejamos",
-          "text": "Nem sempre invejamos aquilo que pensamos invejar. Um amigo compra uma casa e talvez o que desejamos seja segurança. Alguém muda de trabalho e talvez o que nos atrai seja a liberdade de escolher.\n\nTentem distinguir aquilo que viram na vida da outra pessoa daquilo que essa imagem despertou em vocês. Que desejo estava escondido nessa comparação?",
-          "pause": 15
+          "title": "O que ninguém viu",
+          "text": "Há conquistas que parecem pequenas quando as vemos de fora. Uma pessoa volta a andar de bicicleta. Outra entra numa sala onde antes não se sentia à vontade. Alguém finalmente consegue dizer uma frase que andou muito tempo a ensaiar. Não conhecemos todas as manhãs difíceis, as tentativas falhadas ou as pequenas decisões que trouxeram essa pessoa até ali.\n\nA alegria ganha outra dimensão quando reconhecemos o caminho que existe por detrás dela. Nem todos os grandes momentos fazem barulho.",
+          "pause": 11
         },
         {
           "start": 120,
           "end": 180,
-          "title": "A parte da história que não vemos",
-          "text": "Quando observamos a conquista de outra pessoa, vemos um resultado. Raramente conhecemos todas as condições, os acasos, as ajudas ou os obstáculos que contribuíram para ele.\n\nNem precisamos de imaginar que a vida dessa pessoa é pior do que parece para nos sentirmos melhor. Basta reconhecer que vemos apenas uma parte da sua história.",
-          "pause": 15
+          "title": "Duas emoções podem coexistir",
+          "text": "Por vezes, uma boa notícia toca também num desejo nosso. Podemos sentir alegria por alguém e, ao mesmo tempo, perceber que gostaríamos de viver alguma coisa semelhante. Não precisamos de fingir que uma dessas emoções não existe. O que importa é o que fazemos com elas.\n\nEm vez de medir a nossa vida pela vida dos outros, podemos perguntar: o que despertou em mim esta notícia? Será vontade de experimentar, de aprender, de recuperar um sonho que ficou esquecido? Escutem essa vontade com curiosidade.",
+          "pause": 10
         },
         {
           "start": 180,
           "end": 240,
-          "title": "Sentir não é agir",
-          "text": "Podemos sentir alegria pelo sucesso de alguém e, ao mesmo tempo, alguma tristeza por ainda não termos encontrado aquilo que desejamos. As duas emoções podem coexistir.\n\nNão precisamos de transformar a inveja numa crítica, nem de fingir que não existe. Podemos reconhecer o sentimento sem o deixar decidir como tratamos essa pessoa.\n\nComo seria fazer essa distinção?",
-          "pause": 15
+          "title": "Alguém que acreditou",
+          "text": "Recordem, se vos for agradável, uma ocasião em que alguém ficou genuinamente contente por vocês. Talvez não tenha feito um grande discurso. Talvez tenha sido um olhar, um abraço, uma mensagem inesperada, uma pessoa à espera do outro lado da porta. Há gestos que nos fazem perceber que aquilo que vivemos importa também a alguém.\n\nE talvez, nessa altura, essa pessoa nem soubesse a importância do que estava a fazer. Como seria oferecer a alguém essa mesma sensação?",
+          "pause": 12
         },
         {
           "start": 240,
           "end": 300,
-          "title": "Quando a comparação nos ensina",
-          "text": "Talvez uma comparação possa revelar um interesse que nunca tínhamos levado a sério. A liberdade de alguém pode despertar a vontade de aprender uma coisa nova. A sua criatividade pode recordar-nos um projeto esquecido.\n\nSem transformar o caminho dessa pessoa numa medida para o vosso, procurem identificar o que essa emoção vos ensinou sobre os vossos desejos.",
-          "pause": 15
+          "title": "A felicidade que circula",
+          "text": "Pensem nas pequenas cenas em que a alegria passa de uma pessoa para outra. Uma criança mostra, orgulhosa, um desenho. Um amigo conta como correu o primeiro dia de trabalho. Um colega consegue finalmente fazer um exercício que parecia difícil. Há um instante em que não precisamos de acrescentar nada à história, nem de contar uma experiência nossa. Podemos simplesmente estar ali, interessados, e deixar que o momento pertença a quem o está a viver.\n\nÉ uma forma muito concreta de presença.",
+          "pause": 10
         },
         {
           "start": 300,
           "end": 360,
-          "title": "Desejar sem competir",
-          "text": "Nem todos os bens são ilimitados, nem todas as oportunidades estão igualmente disponíveis. Reconhecer isso não exige que façamos de cada conquista alheia uma derrota nossa.\n\nImaginem uma pequena ação possível, relacionada com o desejo que identificaram. Uma conversa, uma informação a procurar, uma experiência a experimentar. Não para ultrapassar alguém, mas para explorar uma possibilidade real.",
-          "pause": 15
+          "title": "Um gesto que fica",
+          "text": "Nos próximos dias, talvez tenham a oportunidade de celebrar alguma coisa com alguém. Não é preciso esperar por uma ocasião especial. Podem perguntar como correu aquilo que era importante para essa pessoa. Podem lembrar-se de uma promessa, reconhecer um esforço ou dizer que ficaram contentes por uma boa notícia. E, se ninguém vos contar uma conquista, podem reparar num progresso que de outra forma passaria despercebido.\n\nImaginem a diferença que uma atenção assim pode fazer num dia perfeitamente normal.",
+          "pause": 12
         },
         {
           "start": 360,
           "end": 420,
-          "title": "Uma pergunta honesta",
-          "text": "Da próxima vez que uma comparação vos incomodar, experimentem perguntar: o que é que isto me revela sobre aquilo que desejo? Talvez a resposta seja diferente daquela que esperavam.\n\nNão é necessário resolver esse desejo agora.\n\nVoltem ao contacto do corpo com o chão. Movimentem suavemente as mãos e os pés e abram os olhos quando estiverem preparados.",
-          "pause": 18
+          "title": "Levar a alegria connosco",
+          "text": "A alegria dos outros não precisa de ser uma medida do que nos falta. Pode ser uma janela para aquilo que ainda é possível, uma oportunidade de aprender, ou simplesmente um momento bonito que tivemos a sorte de testemunhar.\n\nHoje, guardem esta intenção: quando encontrarem uma alegria que não é vossa, experimentem recebê-la sem a diminuir. E quando chegar a vossa vez, permitam que os outros se alegrem convosco.\n\nVoltem a sentir o apoio do corpo. Movimentem os dedos das mãos e dos pés. Abram os olhos quando estiverem preparados.",
+          "pause": 10
         }
       ],
       "id": "feel-20261211",
@@ -120,7 +120,8 @@
       "date": "2026-12-11",
       "usedDate": null,
       "session": "Body&Mind",
-      "theme": "Inveja, comparação e desejo"
+      "theme": "Alegria partilhada, reconhecimento e inspiração sem comparação",
+      "desc": "Celebrar as conquistas dos outros e acolher os próprios desejos com curiosidade."
     },
     {
       "id": "feel-20261214",
@@ -243,6 +244,67 @@
           "pause": 15
         }
       ]
+    },
+    {
+      "title": "O que fazemos com a inveja",
+      "stages": [
+        {
+          "start": 0,
+          "end": 60,
+          "title": "Uma emoção difícil de admitir",
+          "text": "Sintam a respiração, o apoio das mãos, dos pés e da zona lombar.\n\nHá emoções que mostramos facilmente e outras que preferimos esconder. A inveja costuma pertencer ao segundo grupo. Pode surgir quando alguém recebe uma oportunidade que desejávamos, ou quando vemos uma vida que imaginávamos para nós.\n\nRecordem, se quiserem, uma situação ligeira em que reconheceram essa emoção.",
+          "pause": 15
+        },
+        {
+          "start": 60,
+          "end": 120,
+          "title": "O que realmente desejamos",
+          "text": "Nem sempre invejamos aquilo que pensamos invejar. Um amigo compra uma casa e talvez o que desejamos seja segurança. Alguém muda de trabalho e talvez o que nos atrai seja a liberdade de escolher.\n\nTentem distinguir aquilo que viram na vida da outra pessoa daquilo que essa imagem despertou em vocês. Que desejo estava escondido nessa comparação?",
+          "pause": 15
+        },
+        {
+          "start": 120,
+          "end": 180,
+          "title": "A parte da história que não vemos",
+          "text": "Quando observamos a conquista de outra pessoa, vemos um resultado. Raramente conhecemos todas as condições, os acasos, as ajudas ou os obstáculos que contribuíram para ele.\n\nNem precisamos de imaginar que a vida dessa pessoa é pior do que parece para nos sentirmos melhor. Basta reconhecer que vemos apenas uma parte da sua história.",
+          "pause": 15
+        },
+        {
+          "start": 180,
+          "end": 240,
+          "title": "Sentir não é agir",
+          "text": "Podemos sentir alegria pelo sucesso de alguém e, ao mesmo tempo, alguma tristeza por ainda não termos encontrado aquilo que desejamos. As duas emoções podem coexistir.\n\nNão precisamos de transformar a inveja numa crítica, nem de fingir que não existe. Podemos reconhecer o sentimento sem o deixar decidir como tratamos essa pessoa.\n\nComo seria fazer essa distinção?",
+          "pause": 15
+        },
+        {
+          "start": 240,
+          "end": 300,
+          "title": "Quando a comparação nos ensina",
+          "text": "Talvez uma comparação possa revelar um interesse que nunca tínhamos levado a sério. A liberdade de alguém pode despertar a vontade de aprender uma coisa nova. A sua criatividade pode recordar-nos um projeto esquecido.\n\nSem transformar o caminho dessa pessoa numa medida para o vosso, procurem identificar o que essa emoção vos ensinou sobre os vossos desejos.",
+          "pause": 15
+        },
+        {
+          "start": 300,
+          "end": 360,
+          "title": "Desejar sem competir",
+          "text": "Nem todos os bens são ilimitados, nem todas as oportunidades estão igualmente disponíveis. Reconhecer isso não exige que façamos de cada conquista alheia uma derrota nossa.\n\nImaginem uma pequena ação possível, relacionada com o desejo que identificaram. Uma conversa, uma informação a procurar, uma experiência a experimentar. Não para ultrapassar alguém, mas para explorar uma possibilidade real.",
+          "pause": 15
+        },
+        {
+          "start": 360,
+          "end": 420,
+          "title": "Uma pergunta honesta",
+          "text": "Da próxima vez que uma comparação vos incomodar, experimentem perguntar: o que é que isto me revela sobre aquilo que desejo? Talvez a resposta seja diferente daquela que esperavam.\n\nNão é necessário resolver esse desejo agora.\n\nVoltem ao contacto do corpo com o chão. Movimentem suavemente as mãos e os pés e abram os olhos quando estiverem preparados.",
+          "pause": 18
+        }
+      ],
+      "id": "feel-20261211-r1",
+      "state": "archive",
+      "date": null,
+      "usedDate": null,
+      "session": "Body&Mind",
+      "theme": "Inveja, comparação e desejo",
+      "status": "Rascunho anterior · substituído antes da aula"
     }
   ],
   "themes": [
@@ -295,6 +357,11 @@
       "title": "As histórias que herdámos",
       "theme": "Herança intergeracional e tradições",
       "date": null
+    },
+    {
+      "title": "A alegria de ver alguém conseguir",
+      "theme": "Alegria partilhada, reconhecimento e inspiração sem comparação",
+      "date": "2026-12-11"
     }
   ],
   "editorial": "Textos para leitura em grupo, PT-PT, 7 minutos; nunca inclui histórico individual nem dados dos participantes."
